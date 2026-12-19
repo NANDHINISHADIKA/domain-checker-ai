@@ -28,8 +28,6 @@ Example output
 [3] Our function returned: {'domain': 'paypal-login-verify.xyz', 'in_blocklist': True, 'reason': 'Fake PayPal login page'}
 [4] Final answer: No, paypal-login-verify.xyz is not safe. It is flagged as a fake PayPal login page. Do not click the link or enter any details.
 
-Screenshot of my run
-
 Edge case
 
 If a domain is not in the list, the function says so, and the AI explains that "not listed" does not mean "safe".
